@@ -73,6 +73,18 @@ const CONFIG = {
         { type: "video", src: "ai-video-5.mp4", title: "AI Video" },
         { type: "video", src: "ai-video-6.mp4", title: "AI Video" }
       ]
+    },
+    {
+      icon: "🌐",
+      title: "Websites",
+      text: "Modern business websites with online booking, patient reports, WhatsApp ordering and easy updates.",
+      tags: ["Business Website", "Booking", "Reports Portal", "WhatsApp"],
+      items: [
+        { type: "link", src: "poster-1.jpg", url: "https://vyas-diagnostic-center-psi.vercel.app/", title: "Vyas Diagnostic Centre — Website with Booking & Reports" },
+        { type: "link", src: "poster-2.jpg", url: "https://upbite.vercel.app/", title: "Up Bite — Food Brand Website" },
+        { type: "link", src: "poster-3.jpg", url: "https://gangaeyecare.vercel.app/", title: "Ganga Eye Care — Clinic Website" },
+        { type: "link", src: "poster-4.jpg", url: "https://muscleflexgym.vercel.app/", title: "Muscle Flex Gym — Gym Website" }
+      ]
     }
   ],
   reviews: [
@@ -123,7 +135,13 @@ function showSlide(index) {
   modalTitle.textContent = currentCategory + " — " + item.title;
   modalText.textContent = "";
   cvChoices.hidden = true;
-  if (item.type === "image") {
+  if (item.type === "link") {
+    modalVideo.pause();
+    modalVideo.hidden = true;
+    modalImg.hidden = false;
+    modalImg.src = item.src;
+    modalText.innerHTML = '<a class="btn primary" href="' + item.url + '" target="_blank" rel="noopener">Visit Website →</a>';
+  } else if (item.type === "image") {
     modalVideo.pause();
     modalVideo.hidden = true;
     modalImg.hidden = false;
@@ -243,7 +261,7 @@ CONFIG.categories.forEach(category => {
   card.className = "card category-card";
   card.type = "button";
   const firstVideo = category.items.find(item => item.type === "video");
-  const firstImage = category.items.find(item => item.type === "image");
+  const firstImage = category.items.find(item => item.type === "image" || item.type === "link");
   const preview = firstVideo
     ? `<video muted loop playsinline autoplay preload="auto" src="${firstVideo.src}#t=0.5"></video>`
     : firstImage
