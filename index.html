@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FRAMEORA — 3D Animation, CGI, AI Video & Creative Studio</title>
+<meta name="description" content="FRAMEORA is a creative studio for 3D animation, CGI films, 2D animation, graphics and AI videos. Watch our work and start your project.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700;900&family=Syne:wght@600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="nav">
+  <a class="brand" href="#home"><img src="images/logo.png" alt="FRAMEORA logo"><span class="brand-name">FRAMEORA</span></a>
+  <button id="menuBtn" class="menu-btn" type="button" aria-label="Open menu">MENU <span>☰</span></button>
+  <nav id="mainNav">
+    <a href="#home">Home</a>
+    <a href="#work">Work</a>
+    <a href="#about">About Us</a>
+    <a href="#software">Software</a>
+    <a href="#team">Our Team</a>
+    <a href="#reviews">Reviews</a>
+    <button id="cvNavBtn" class="lang-btn" type="button">CV</button>
+    <a class="talk" href="#contact">LET'S TALK</a>
+  </nav>
+</header>
+
+<section class="hero" id="home">
+  <video id="heroVideo" autoplay muted loop playsinline src="videos/hero-3d.mp4"></video>
+  <div class="hero-shade"></div>
+  <div class="hero-text">
+    <p class="kicker">3D ANIMATION • CGI • 2D ANIMATION • GRAPHICS • AI VIDEOS</p>
+    <h1>FRAMEORA</h1>
+    <p class="hero-sub">A motion design, CGI and creative content studio crafting films that make brands impossible to ignore.</p>
+    <div class="hero-btns">
+      <a class="btn primary" href="#work">See Our Work</a>
+      <a class="btn ghost" href="#contact">Start a Project</a>
+    </div>
+    <div class="reel-toggle" role="tablist" aria-label="Showreel">
+      <button id="btn3d" class="active" type="button">▶ 3D Work</button>
+      <button id="btn2d" type="button">▶ 2D Work</button>
+    </div>
+  </div>
+  <div class="hero-strip"><span>INDEPENDENT CREATIVE STUDIO</span><span class="scroll-arrow">↓</span><span>INDIA · WORLDWIDE</span></div>
+</section>
+
+<div class="marquee" aria-hidden="true"><div class="marquee-track">
+  <span>3D ANIMATION ✦ CGI FILMS ✦ 2D ANIMATION ✦ GRAPHICS ✦ AI VIDEOS ✦ PRODUCT FILMS ✦ BRAND VISUALS ✦&nbsp;</span>
+  <span>3D ANIMATION ✦ CGI FILMS ✦ 2D ANIMATION ✦ GRAPHICS ✦ AI VIDEOS ✦ PRODUCT FILMS ✦ BRAND VISUALS ✦&nbsp;</span>
+</div></div>
+
+<section id="work" class="section">
+  <div class="wrap">
+    <p class="kicker dark">01 — OUR WORK</p>
+    <h2>What We Create</h2>
+    <p class="lead">Choose a category to explore our work. Slide through the films inside each collection.</p>
+    <div class="grid" id="categoryGrid"></div>
+  </div>
+</section>
+
+<section id="about" class="section alt">
+  <div class="wrap">
+    <p class="kicker dark">02 — ABOUT FRAMEORA</p>
+    <div class="imagination">Imagination</div>
+    <h2>About FRAMEORA</h2>
+    <p class="lead">FRAMEORA is a creative studio where 3D animation, CGI product films, AI videos, 2D animation and graphics are crafted under one roof. From the first idea to the final film, every frame is designed to hold attention and elevate your brand.</p>
+    <div class="stats">
+      <div><b>4+</b><span>Years of 3D experience</span></div>
+      <div><b>5</b><span>Creative specialisations</span></div>
+      <div><b>1</b><span>Studio for your complete project</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="capabilities" class="section">
+  <div class="wrap">
+    <p class="kicker dark">03 — OUR CAPABILITIES</p>
+    <h2>Our Capabilities</h2>
+    <div class="chips">
+      <span>3D Animation</span><span>Character Animation</span><span>Product Animation</span>
+      <span>3D Modelling</span><span>CGI Product Films</span><span>AI Product Videos</span>
+      <span>AI Walkthroughs</span><span>2D Story Animation</span><span>Explainer Videos</span>
+      <span>Poster Design</span><span>Banner Design</span><span>Label Design</span>
+      <span>Thumbnail Design</span><span>Logo & Branding</span><span>Motion Graphics</span>
+    </div>
+  </div>
+</section>
+
+<section id="software" class="section alt">
+  <div class="wrap">
+    <p class="kicker dark">04 — TOOLS &amp; SOFTWARE</p>
+    <h2>Software We Work With</h2>
+    <p class="lead">We use industry-standard software across 3D animation, CGI, video editing, motion graphics and design — so every project is produced with the right tool, at a professional standard.</p>
+    <div class="grid software-grid">
+      <article class="card software-card"><div class="software-logo logo-img"><img src="images/software/premiere.svg" alt="Adobe Premiere Pro logo"></div><h3>Adobe Premiere Pro</h3><p>Professional video editing, colour correction and final film delivery.</p></article>
+      <article class="card software-card"><div class="software-logo logo-img"><img src="images/software/aftereffects.svg" alt="Adobe After Effects logo"></div><h3>Adobe After Effects</h3><p>Motion graphics, visual effects, compositing and animated titles.</p></article>
+      <article class="card software-card"><div class="software-logo logo-img"><img src="images/software/blender.svg" alt="Blender logo"></div><h3>Blender</h3><p>3D animation, product films, CGI scenes, lighting and rendering.</p></article>
+      <article class="card software-card"><div class="software-logo logo-img"><img src="images/software/maya.svg" alt="Autodesk Maya logo"></div><h3>Autodesk Maya</h3><p>Character animation, rigging and production-quality 3D workflows.</p></article>
+      <article class="card software-card"><div class="software-logo logo-img"><img src="images/software/illustrator.svg" alt="Adobe Illustrator logo"></div><h3>Adobe Illustrator</h3><p>Logo design, vector illustration, branding and print artwork.</p></article>
+      <article class="card software-card"><div class="software-logo logo-img logo-white"><img src="images/software/coreldraw.svg" alt="CorelDRAW logo"></div><h3>CorelDRAW</h3><p>Poster, banner, label and large-format print design.</p></article>
+      <article class="card software-card"><div class="software-logo logo-img"><img src="images/software/photoshop.svg" alt="Adobe Photoshop logo"></div><h3>Adobe Photoshop</h3><p>Photo editing, thumbnails, posters and creative image design.</p></article>
+      <article class="card software-card"><div class="software-logo logo-img logo-white"><img src="images/software/unreal.svg" alt="Unreal Engine logo"></div><h3>Unreal Engine</h3><p>Real-time 3D environments, virtual production and interactive visuals.</p></article>
+    </div>
+  </div>
+</section>
+
+<section id="team" class="section alt">
+  <div class="wrap">
+    <p class="kicker dark">05 — OUR TEAM</p>
+    <h2>Meet the Team</h2>
+    <p class="lead">View our CVs to explore our experience, skills and creative journey.</p>
+    <div class="grid team-grid">
+      <article class="card person">
+        <h3>Aditya Gupta</h3>
+        <p class="role">Founder • 3D Animator Artist</p>
+        <p>Four years of experience in Blender 3D, character animation, event stage design, CGI and AI video production.</p>
+        <button class="btn primary" type="button" data-cv="images/cv-3d.jpg" data-name="Aditya Gupta — 3D CV">View 3D CV →</button>
+      </article>
+      <article class="card person">
+        <h3>Creative Partner</h3>
+        <p class="role">Co-founder • 2D Animation & Graphics</p>
+        <p>Specialising in 2D animation, illustration and graphic design for brands and digital platforms.</p>
+        <button class="btn ghost-dark" type="button" data-cv="images/cv-2d.jpg" data-name="Creative Partner — 2D CV">View 2D CV →</button>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="reviews" class="section">
+  <div class="wrap">
+    <p class="kicker dark">06 — REVIEWS</p>
+    <h2>What Clients Say</h2>
+    <div class="grid" id="reviewGrid"></div>
+  </div>
+</section>
+
+<section id="contact" class="section alt">
+  <div class="wrap contact-grid">
+    <div>
+      <p class="kicker dark">07 — LET'S CREATE SOMETHING</p>
+      <h2>Let's Create Something</h2>
+      <p class="lead">Tell us about your project. Your enquiry will open directly in WhatsApp, where you can also attach your files and references.</p>
+      <p class="contact-line">📱 WhatsApp / Call: <a href="https://wa.me/918707661640">+91 8707661640</a></p>
+      <p class="contact-line">✉️ Email: <a href="mailto:alxaditya31@gmail.com">alxaditya31@gmail.com</a></p>
+      <p class="contact-line">📸 Instagram: <a href="https://instagram.com/frameora.creative_" target="_blank" rel="noopener">@frameora.creative_</a></p>
+      <!-- LINKEDIN LINK: Replace the link below with your FRAMEORA LinkedIn page link on GitHub. -->
+      <p class="contact-line"><span class="linkedin-logo" aria-hidden="true">in</span> LinkedIn: <a href="https://www.linkedin.com/company/frameora" target="_blank" rel="noopener">FRAMEORA on LinkedIn</a></p>
+    </div>
+    <form id="projectForm" class="form">
+      <label>Your name *<input name="name" required placeholder="Enter your name"></label>
+      <label>Mobile / WhatsApp number *<input name="mobile" required inputmode="tel" placeholder="Enter your number"></label>
+      <label>What would you like to create? *
+        <select name="project" required>
+          <option value="">Select a service</option>
+          <option>3D Animation</option><option>CGI Video</option><option>2D Animation</option>
+          <option>Graphics</option><option>AI Video</option><option>Something else</option>
+        </select>
+      </label>
+      <label>Tell us about your project<textarea name="details" rows="4" placeholder="What would you like to create, and when do you need it?"></textarea></label>
+      <label>Your file (photo, video or reference)<input name="file" type="file"></label>
+      <p class="note">After submitting, WhatsApp will open. Please attach your selected file in the chat.</p>
+      <button class="btn primary big" type="submit">Send on WhatsApp →</button>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">FRAMEORA • 3D Animation • CGI • 2D Animation • Graphics • AI Videos<br>
+  <small>© FRAMEORA — Aditya Gupta</small></div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/918707661640?text=Hi%20FRAMEORA%2C%20I%20would%20like%20to%20discuss%20a%20project." target="_blank" rel="noopener">💬 WhatsApp</a>
+
+<!-- Work slider / CV popup -->
+<div class="modal" id="modal" hidden>
+  <div class="modal-box">
+    <button class="modal-close" id="modalClose" type="button" aria-label="Close">✕</button>
+    <h3 id="modalTitle"></h3>
+    <div class="slider" id="slider">
+      <button class="slide-btn prev" id="slidePrev" type="button" aria-label="Previous">‹</button>
+      <video id="modalVideo" controls playsinline hidden></video>
+      <img id="modalImg" alt="FRAMEORA work" hidden>
+      <button class="slide-btn next" id="slideNext" type="button" aria-label="Next">›</button>
+    </div>
+    <div class="slide-meta"><span id="slideCounter"></span><div class="dots" id="slideDots"></div></div>
+    <div class="cv-choices" id="cvChoices" hidden>
+      <button class="btn primary" type="button" data-cv="images/cv-3d.jpg" data-name="Aditya Gupta — 3D CV">View 3D CV</button>
+      <button class="btn ghost-dark" type="button" data-cv="images/cv-2d.jpg" data-name="Creative Partner — 2D CV">View 2D CV</button>
+    </div>
+    <p id="modalText"></p>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
