@@ -245,7 +245,7 @@ CONFIG.categories.forEach(category => {
   const firstVideo = category.items.find(item => item.type === "video");
   const firstImage = category.items.find(item => item.type === "image");
   const preview = firstVideo
-    ? `<video muted loop playsinline preload="metadata" src="${firstVideo.src}"></video>`
+    ? `<video muted loop playsinline autoplay preload="auto" src="${firstVideo.src}#t=0.5"></video>`
     : firstImage
       ? `<img class="category-thumb" src="${firstImage.src}" alt="${category.title}">`
       : `<div class="graphics-preview">🎨</div>`;
