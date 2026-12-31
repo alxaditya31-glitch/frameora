@@ -3,8 +3,8 @@
 // To add a new video: place the file in its category folder
 // inside "videos" and add one line to that category below.
 // Graphics: add poster/banner/label/thumbnail images to
-// "videos/graphics" and list them in the graphics items.
-// CV files: images/cv-3d.jpg and images/cv-2d.jpg
+// "graphics" and list them in the graphics items.
+// CV files: cv-3d.jpg and cv-2d.jpg
 // ============================================================
 const CONFIG = {
   whatsapp: "918707661640",
@@ -15,15 +15,15 @@ const CONFIG = {
       text: "Character animation, product animation, 3D modelling and cinematic 3D films crafted frame by frame.",
       tags: ["3D Animation", "Product", "Character", "3D Model", "Modelling"],
       items: [
-        { type: "video", src: "videos/3d-animation/3d-animation-1.mp4", title: "3D Animation" },
-        { type: "video", src: "videos/3d-animation/3d-animation-2.mp4", title: "3D Animation" },
-        { type: "video", src: "videos/3d-animation/3d-animation-3.mp4", title: "3D Animation" },
-        { type: "video", src: "videos/3d-animation/3d-animation-4.mp4", title: "3D Animation" },
-        { type: "video", src: "videos/3d-animation/3d-animation-5.mp4", title: "3D Animation" },
-        { type: "video", src: "videos/3d-animation/3d-animation-6.mp4", title: "3D Animation" },
-        { type: "video", src: "videos/3d-animation/3d-animation-7.mp4", title: "3D Animation" },
-        { type: "video", src: "videos/3d-animation/3d-product-animation-1.mp4", title: "3D Product Animation" },
-        { type: "video", src: "videos/3d-animation/3d-product-animation-2.mp4", title: "3D Product Animation" }
+                { type: "video", src: "3d-animation-1.mp4", title: "3D Animation" },
+        { type: "video", src: "3d-animation-2.mp4", title: "3D Animation" },
+        { type: "video", src: "3d-animation-3.mp4", title: "3D Animation" },
+        { type: "video", src: "3d-animation-4.mp4", title: "3D Animation" },
+        { type: "video", src: "3d-animation-5.mp4", title: "3D Animation" },
+        { type: "video", src: "3d-animation-6.mp4", title: "3D Animation" },
+        { type: "video", src: "3d-animation-7.mp4", title: "3D Animation" },
+        { type: "video", src: "3d-product-animation-1.mp4", title: "3D Product Animation" },
+        { type: "video", src: "3d-product-animation-2.mp4", title: "3D Product Animation" }
       ]
     },
     {
@@ -32,10 +32,10 @@ const CONFIG = {
       text: "Photorealistic CGI product films and brand visuals that make products look larger than life.",
       tags: ["CGI Films", "Product CGI", "Brand Visuals"],
       items: [
-        { type: "video", src: "videos/cgi/cgi-1.mp4", title: "CGI Film" },
-        { type: "video", src: "videos/cgi/cgi-3.mp4", title: "CGI Film" },
-        { type: "video", src: "videos/cgi/cgi-4.mp4", title: "CGI Film" },
-        { type: "video", src: "videos/cgi/cgi-2.mp4", title: "CGI Film" }
+        { type: "video", src: "cgi-1.mp4", title: "CGI Film" },
+        { type: "video", src: "cgi-2.mp4", title: "CGI Film" },
+        { type: "video", src: "cgi-3.mp4", title: "CGI Film" },
+        { type: "video", src: "cgi-4.mp4", title: "CGI Film" }
       ]
     },
     {
@@ -44,8 +44,8 @@ const CONFIG = {
       text: "Expressive 2D story animation, cartoon films and explainer videos with memorable characters.",
       tags: ["Story Animation", "Cartoon", "Explainer"],
       items: [
-        { type: "video", src: "videos/2d-animation/2d-animation-1.mp4", title: "2D Animation Story" },
-        { type: "video", src: "videos/2d-animation/2d-animation-2.mp4", title: "2D Animation Story" }
+        { type: "video", src: "2d-animation-1.mp4", title: "2D Animation Story" },
+        { type: "video", src: "2d-animation-2.mp4", title: "2D Animation Story" }
       ]
     },
     {
@@ -54,10 +54,10 @@ const CONFIG = {
       text: "Posters, banners, labels and thumbnails designed to stop the scroll and strengthen your brand.",
       tags: ["Poster", "Banner", "Label", "Thumbnail"],
       items: [
-        { type: "image", src: "videos/graphics/poster-1.jpg", title: "Poster Design" },
-        { type: "image", src: "videos/graphics/poster-2.jpg", title: "Poster Design" },
-        { type: "image", src: "videos/graphics/poster-3.jpg", title: "Poster Design" },
-        { type: "image", src: "videos/graphics/poster-4.jpg", title: "Poster Design" }
+        { type: "image", src: "poster-1.jpg", title: "Poster Design" },
+        { type: "image", src: "poster-2.jpg", title: "Poster Design" },
+        { type: "image", src: "poster-3.jpg", title: "Poster Design" },
+        { type: "image", src: "poster-4.jpg", title: "Poster Design" }
       ]
     },
     {
@@ -66,12 +66,12 @@ const CONFIG = {
       text: "AI product films, runway-style visuals, walkthroughs and scroll-stopping AI advertisements.",
       tags: ["AI Product Films", "Walkthrough", "AI Ads"],
       items: [
-        { type: "video", src: "videos/ai-videos/ai-video-1.mp4", title: "AI Video" },
-        { type: "video", src: "videos/ai-videos/ai-video-2.mp4", title: "AI Video" },
-        { type: "video", src: "videos/ai-videos/ai-video-3.mp4", title: "AI Video" },
-        { type: "video", src: "videos/ai-videos/ai-video-4.mp4", title: "AI Video" },
-        { type: "video", src: "videos/ai-videos/ai-video-5.mp4", title: "AI Video" },
-        { type: "video", src: "videos/ai-videos/ai-video-6.mp4", title: "AI Video" }
+        { type: "video", src: "ai-video-1.mp4", title: "AI Video" },
+        { type: "video", src: "ai-video-2.mp4", title: "AI Video" },
+        { type: "video", src: "ai-video-3.mp4", title: "AI Video" },
+        { type: "video", src: "ai-video-4.mp4", title: "AI Video" },
+        { type: "video", src: "ai-video-5.mp4", title: "AI Video" },
+        { type: "video", src: "ai-video-6.mp4", title: "AI Video" }
       ]
     }
   ],
@@ -98,8 +98,8 @@ function setReel(src, activeBtn, otherBtn) {
   activeBtn.classList.add("active");
   otherBtn.classList.remove("active");
 }
-btn3d.addEventListener("click", () => setReel("videos/hero-3d.mp4", btn3d, btn2d));
-btn2d.addEventListener("click", () => setReel("videos/hero-2d.mp4", btn2d, btn3d));
+btn3d.addEventListener("click", () => setReel("hero-3d.mp4", btn3d, btn2d));
+btn2d.addEventListener("click", () => setReel("hero-2d.mp4", btn2d, btn3d));
 
 // ---------- Modal + slider ----------
 const modal = document.getElementById("modal");
@@ -245,7 +245,7 @@ CONFIG.categories.forEach(category => {
   const firstVideo = category.items.find(item => item.type === "video");
   const firstImage = category.items.find(item => item.type === "image");
   const preview = firstVideo
-    ? `<video muted loop playsinline preload="metadata" src="${firstVideo.src}"></video>`
+    ? `<video muted loop playsinline autoplay preload="auto" src="${firstVideo.src}#t=0.5"></video>`
     : firstImage
       ? `<img class="category-thumb" src="${firstImage.src}" alt="${category.title}">`
       : `<div class="graphics-preview">🎨</div>`;
