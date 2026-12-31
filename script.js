@@ -80,10 +80,10 @@ const CONFIG = {
       text: "Modern business websites with online booking, patient reports, WhatsApp ordering and easy updates.",
       tags: ["Business Website", "Booking", "Reports Portal", "WhatsApp"],
       items: [
-        { type: "link", src: "poster-1.jpg", url: "https://vyas-diagnostic-center-psi.vercel.app/", title: "Vyas Diagnostic Centre — Website with Booking & Reports" },
-        { type: "link", src: "poster-2.jpg", url: "https://upbite.vercel.app/", title: "Up Bite — Food Brand Website" },
-        { type: "link", src: "poster-3.jpg", url: "https://gangaeyecare.vercel.app/", title: "Ganga Eye Care — Clinic Website" },
-        { type: "link", src: "poster-4.jpg", url: "https://muscleflexgym.vercel.app/", title: "Muscle Flex Gym — Gym Website" }
+        { type: "link", src: "website-vyas.jpg", url: "https://vyas-diagnostic-center-psi.vercel.app/", title: "Vyas Diagnostic Centre — Website with Booking & Reports" },
+        { type: "link", src: "website-upbite.jpg", url: "https://upbite.vercel.app/", title: "Up Bite — Food Brand Website" },
+        { type: "link", src: "website-ganga.jpg", url: "https://gangaeyecare.vercel.app/", title: "Ganga Eye Care — Clinic Website" },
+        { type: "link", src: "website-muscleflex.jpg", url: "https://muscleflexgym.vercel.app/", title: "Muscle Flex Gym — Gym Website" }
       ]
     }
   ],
