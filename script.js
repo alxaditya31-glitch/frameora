@@ -54,10 +54,10 @@ const CONFIG = {
       text: "Posters, banners, labels and thumbnails designed to stop the scroll and strengthen your brand.",
       tags: ["Poster", "Banner", "Label", "Thumbnail"],
       items: [
-        { type: "image", src: "poster-1.jpg", title: "Poster Design" },
-        { type: "image", src: "poster-2.jpg", title: "Poster Design" },
-        { type: "image", src: "poster-3.jpg", title: "Poster Design" },
-        { type: "image", src: "poster-4.jpg", title: "Poster Design" }
+        { type: "image", src: "poster-1.png", title: "Poster Design" },
+        { type: "image", src: "poster-2.png", title: "Poster Design" },
+        { type: "image", src: "poster-3.png", title: "Poster Design" },
+        { type: "image", src: "poster-4.png", title: "Poster Design" }
       ]
     },
     {
